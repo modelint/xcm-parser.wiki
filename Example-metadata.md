@@ -1,3 +1,6 @@
+This example metadata section is taken from an [older version](https://github.com/modelint/xcm-parser/blob/main/input/elevator.xcm) of the Elevator Management domain's class model.
+
+```
 metadata
     Title : Elevator Management Class Model
     Author : Leon Starr
@@ -8,3 +11,4 @@ metadata
     Organization : Model Integration, LLC / www.modelint.com
     Copyright notice > MIT
     Organization logo > mint
+```
