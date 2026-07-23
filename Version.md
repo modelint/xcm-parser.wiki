@@ -2,4 +2,4 @@ I use semantic versioning for models that do actually result in code and to the 
 
     Version : 3.4.0
 
-But you can supply any string you like.
+The grammar just sees a string.
