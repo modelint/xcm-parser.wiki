@@ -8,7 +8,7 @@ subsystem Elevator, ELEV 1-99
 
 ```
 
-The grammar is:
+The grammar for the two combined lines is the subsystem term (which includes the domain line):
 
 ```
 subsystem = EOL* metadata? domain_header subsystem_header class_set rel_section? EOF
@@ -21,3 +21,6 @@ subsystem_alias = ',' SP acword
 num_range = ordinal '-' ordinal
 
 ```
+
+See the side bar for a detailed breakdown of each of the two lines.
+
