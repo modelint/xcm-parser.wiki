@@ -51,3 +51,6 @@ The grammar itself doesn't care. But your downstream modules might.  Flatland, f
 
 The general rule is that if something breaks downstream, you should get an informative error telling you that there is an issue with your metadata.
 
+#### Can I add my own fields?
+
+Absolutely. No downstream module should care if there is metadata it doesn't use.
