@@ -43,5 +43,5 @@ Here the name of the item is followed by a `>` symbol and a `resource_item`.  Th
 
 For example, the [flatland](https://github.com/modelint/flatland) module passes the name `MIT` to the [tablet-svg](https://github.com/modelint/tablet-svg) module which resolves it to a file name in the users `~/.config/mi-tablet/images` directory using the dictionary defined in the `~/.config/mi-tablet/images.yaml` file.
 
-Unlike an item, the text describing a `resource_item` is not an arbitrary string. Rather, it is a series of one or more `word` tokens delimited by single spaces. See the `// Words and delimiters` section of the grammar file for more detail.
+Unlike an item, the text describing a `resource_item` is not an arbitrary string. Rather, it is a series of one or more `word` tokens delimited by single spaces. This helps ensure that the item can be mapped to a proper URL. See the `// Words and delimiters` section of the grammar file for more detail.
 
