@@ -1,8 +1,3 @@
-### Overview
-
-+ [Welcome](https://github.com/modelint/xcm-parser/wiki)
-
----
 ### Metadata section
 
 + [[Snap together modules]]
