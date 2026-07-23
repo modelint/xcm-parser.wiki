@@ -1,6 +1,7 @@
 ### Metadata section
 
 + [[Metadata excerpt]]
++ [[Metadata grammar]]
 + [[Title]]
 + [[Author]]
 + [[Document ID]]
