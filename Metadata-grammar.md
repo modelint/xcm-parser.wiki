@@ -13,9 +13,7 @@ metadata
     Organization logo > mint
 ```
 
-Now let's see how the grammar defines the overall structure above.
-
-Note that the excerpt below is cut and paste for explanation — when in doubt look at the file itself.
+Now let's see how the grammar excerpt below defines the overall structure.
 
 ```
 // Metadata
@@ -29,10 +27,17 @@ text_item = ':' SP* r'.*' // Field content can be any text
 
 The metadata section starts with an unindented header which is just the keyword `metadata`.
 
-It is followed by zero or many data items, each indented and naming either an item or a resource.
+This header is followed by any number of data items, each indented and naming either an item or a resource.
 
 #### Item
 
     Document ID : mint.elevator3.td.1
 
 The name of an item is followed by a colon and a `text_item` which is any string you want to supply. The single white space on each side of the colon is for readability, but not required by the grammar.
+
+#### Resource
+
+        Copyright notice > MIT
+
+Here the name of the item is followed by a `>` symbol and the name of a resource (file) found in your
+
