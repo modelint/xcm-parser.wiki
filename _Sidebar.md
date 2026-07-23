@@ -18,9 +18,6 @@
 ### Relatonships section
 
 + [[Metamodel builder]]
-+ [[Model file parsers]]
-+ [[Database]]
-+ [[Draw Engine]]
 
 ---
 
