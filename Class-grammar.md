@@ -1,3 +1,22 @@
+We create a separate xcm file for each subsystem within a domain. Since the example Elevator Management domain consists of only one subsystem, the domain specifies only one xcm file.
+
+Before we get to the class section, we specify the domain and subsystem of this xcm file.
+
+```
+domain Elevator Management, EVMAN
+subsystem Elevator, ELEV 1-99
+class Accessible Shaft Level
+attributes
+    Floor {I, R3}
+    Shaft {I, R3}
+    Bank {R3c}
+    Stop requested : Boolean
+--
+
+```
+
+
+
 ```
 // Classes
 class_set = class_block*  // All classes in the subsystem
