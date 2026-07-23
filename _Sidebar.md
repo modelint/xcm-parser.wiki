@@ -27,5 +27,5 @@
 
 ### Class modeling resources
 
-+ [Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel)
++ [Shlaer-Mellor modeling resources](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
