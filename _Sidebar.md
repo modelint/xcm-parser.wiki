@@ -1,6 +1,6 @@
 ### Metadata
 
-+ [[Metadata grammar]]
++ [Grammar](https://github.com/modelint/xcm-parser/wiki/Metadata-grammar)
 + [[Title]]
 + [[Author]]
 + [[Document ID]]
