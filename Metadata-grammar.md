@@ -45,3 +45,9 @@ For example, the [flatland](https://github.com/modelint/flatland) module passes 
 
 Unlike an item, the text describing a `resource_item` is not an arbitrary string. Rather, it is a series of one or more `word` tokens delimited by single spaces. This helps ensure that the item can be mapped to a proper URL. See the `// Words and delimiters` section of the grammar file for more detail.
 
+#### Do I need all these fields?
+
+The grammar itself doesn't care. But your downstream modules might.  Flatland, for example, uses many of these if you specify a title block, but I believe (apologies for the lack of conviction here, been a while since I've looked at the code) that it will just display empty space or nothing at all if the metadata is missing.
+
+The general rule is that if something breaks downstream, you should get an informative error telling you that there is an issue with your metadata.
+
