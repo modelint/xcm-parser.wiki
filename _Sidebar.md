@@ -15,13 +15,20 @@
 
 ### Classes
 
-+ [[Pipeline overview]]
++ [[Class grammar]]
++ [[Domain]]
++ [[Subsystem]]
++ [[Class name]]
++ [[Attributes]]
 
 ---
 
 ### Relatonships
 
-+ [[Metamodel builder]]
++ [[Relationship grammar]]
++ [[Associations]]
++ [[Generalizations]]
++ [[Ordinals]]
 
 ---
 
