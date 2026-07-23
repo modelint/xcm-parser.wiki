@@ -15,7 +15,10 @@ Here we have the keyword `subsystem` followed by the an `icaps_name` a comma spa
 the short name (alias). This is works just like it does for the domain name alias so please refer to that
 explanation.
 
-There is also a number range after a single required space.
+There is also a number range after a single required space. Each end of the range is an `ordinal` as defined in the
+grammar:
+
+    ordinal = r'[1-9][0-9]*' // A counting number starting at 1
 
 Numbers are primarily used for naming relationships within a subsystem.  Thus, relationships in the
 `Elevator` subsystem will be named `R1`, `R2`, ...
