@@ -39,5 +39,7 @@ The name of an item is followed by a colon and a `text_item` which is any string
 
         Copyright notice > MIT
 
-Here the name of the item is followed by a `>` symbol and the name of a resource (file) found in your
+Here the name of the item is followed by a `>` symbol and the name of a resource.  The grammar itself does not resolve the resource to a file name, but the information is passed along to whatever Blueprint module uses it.
+
+For example, the [flatland](https://github.com/modelint/flatland) module passes the name `MIT` to the [tablet-svg](https://github.com/modelint/tablet-svg) module which resolves it to a file name in the users `~/.config/mi-tablet/images` directory using the dictionary defined in the `~/.config/mi-tablet/images.yaml` file.
 
