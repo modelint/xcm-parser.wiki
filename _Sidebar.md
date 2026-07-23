@@ -1,6 +1,9 @@
 ### Metadata section
 
 + [[Example metadata]]
++ [[Title]]
++ [[Author]]
++ [[Document ID]]
 
 ---
 
