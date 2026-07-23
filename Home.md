@@ -1,4 +1,4 @@
-## Executable class model (XCM) parser
+## XCM (executable class model) parser
 
 This wiki explains how a Shlaer-Mellor Executable UML model is defined in an xcm text file.
 
