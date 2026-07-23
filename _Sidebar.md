@@ -1,4 +1,4 @@
-### Metadata section
+### Metadata
 
 + [[Metadata grammar]]
 + [[Title]]
@@ -13,13 +13,13 @@
 
 ---
 
-### Class section
+### Classes
 
 + [[Pipeline overview]]
 
 ---
 
-### Relatonships section
+### Relatonships
 
 + [[Metamodel builder]]
 
