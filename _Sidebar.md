@@ -1,6 +1,6 @@
 ### Metadata section
 
-+ [[Snap together modules]]
++ [[Example metadata]]
 
 ---
 
