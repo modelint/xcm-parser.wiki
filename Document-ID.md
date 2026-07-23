@@ -6,4 +6,6 @@ Organization name, system name possibly followed by subsystem or any other focus
 
 Documents are generally things that are source materials that are used to generate other artifacts like code. So they are typically maintained like code whereas notes are anything from a screenshot of a note scrawled on a whiteboard to a detailed study of some topic.
 
-I often use `bk` referencing background docs sourced by other people or organizations.
+And I often use `bk` referencing background docs sourced by other people or organizations.
+
+Again, the grammar just sees an unstructured string.
