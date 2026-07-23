@@ -4,6 +4,12 @@
 + [[Title]]
 + [[Author]]
 + [[Document ID]]
++ [[Version]]
++ [[Creation date]]
++ [[Modification date]]
++ [[Organization]]
++ [[Copyright notice]]
++ [[Organization logo]]
 
 ---
 
