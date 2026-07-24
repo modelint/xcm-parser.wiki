@@ -68,6 +68,11 @@ be a single attribute: `Shaft.Bank`. The same is true of the referenced attribut
 So the line is simply saying that the `Shaft.Bank` attribute references the value of the `Bank.Name` attribute.
 In other words, any value of `Shaft.Bank` must match a value of `Bank.Name`.
 
+It is not obvious from the diagram alone that the `Shaft.Bank {R1}` attribute references the
+`Bank.Name {I}` attribute. An experienced modeler will expect a reference along the indicated relationship to land
+on the identifier. In practice, there's rarely any confusion. But our text in the xcm file removes any potential doubt.
+It reinforces the point that a diagram is simply a view of an underlying model.
+
 Here is an association formalization (`binref`) that involves multiple attributes.
 
 ```
