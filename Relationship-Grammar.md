@@ -37,5 +37,6 @@ The indented `rname` token defines a relationship's name as a short string consi
 (if this is an ordinal relationship) followed by an `R` followed by a number.
 
 We also see that there are three possible types. Each is indented to line up with the relationship name.
+And each is terminated by an unidented `--` separator.
 
 See the sidebar for a breakdown of each of these relationship types.
