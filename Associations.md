@@ -139,4 +139,22 @@ referenced (target) side of the association.
 
 Take a look at the `reflex` grammar term inside the `binref` term in our grammar excerpt up above.
 
-Unfortunatley, I don't have an example in the elevator model, but here's one from ...
+Unfortunatley, I don't have an example in the elevator model, but here's one from one of my
+models defining adjacent driving lanes for autonomous driving.
+
+```
+    R21
+    is outside adjacent to, Mc Lane Division
+    is inside adjacent to, Mc Lane Division
+    1 Lane
+    Lane.(Inside division, Road Segment) -> Lane Division.(Inside division, Road Segment).is inside adjacent to
+    Lane.(Outside division, Road Segment) -> Lane Division.(Outside division, Road Segment).is outside adjacent to
+--
+```
+Note the `reflex` term on the far right of each formalization line. That rightmost `reflex` term establishes
+which side of the assocation is traversed to locate the target identifier. Intuitively, you can work it out
+by just matching up the phrase and target attribute names. That's fine for the diagram, but not the model itself.
+
+Here's the diagram:
+
+[[images/associations_40.png]]
