@@ -34,6 +34,7 @@ The two sides of the association are represented by the `t_side` and `p_side` to
 structure. This is a verb phrase (any sequence of lower case words), followed by a comma and a single space.
 After that, on the same line, you have the multiplicity.  Here's the grammar for that:
 
+#### Multiplicity
 ```
 mult = r'[1M]c?' // Binary relationship multiplicity, Shlaer-Mellor notation
 ```
@@ -41,6 +42,8 @@ That's either a `1` or `M` cardinality followed by a `c` if it is conditional (z
 So a UML `0..1` would be `1c` (one conditional), and `*` would be `Mc`.
 
 The multiplicity is followed by a single space and then you have the `icaps_name` of the target class.
+
+#### Reference formalization (single attribute)
 
 The final line in the `R1` example defines each referential attribute, one in this case, that formalizes the
 association. This is a `binref` token with the following grammar:
@@ -73,7 +76,9 @@ It is not obvious from the diagram alone that the `Shaft.Bank {R1}` attribute re
 on the identifier. In practice, there's rarely any confusion. But our text in the xcm file removes any potential doubt.
 It reinforces the point that a diagram is simply a view of an underlying model.
 
-Here is an association formalization (`binref`) that involves multiple attributes.
+#### Reference formalization (multi-attribute)
+
+Here is an association formalization (`binref`) that references a multi-attribute identifier.
 
 ```
     R43
@@ -81,6 +86,10 @@ Here is an association formalization (`binref`) that involves multiple attribute
     is at, 1 Shaft Level
     Cabin.(Shaft, Current floor) -> Shaft Level.(Shaft, Floor)
 ```
+Here the identifier of Shaft Level consists of two attributes. The formalization therefore requires two attributes
+on each side to gurantee that a single instance of Shaft Level is referenced.
+
+And here is a generated diagram excerpt:
 
 [[images/associations_20.png]]
 
@@ -91,3 +100,28 @@ types match, but that detail is not checked by the class model parser.
 Consequently, the ordering of attribute names in each pair of parentheses must match.
 If it doesn't, the downstream [population module](https://github.com/modelint/xuml-populate) will have a word with 
 you when it tries to load your model.
+
+#### Associative reference
+
+An associative reference adds a third association class to house the a reference to the class on each side
+of the binary association.  Here's an example:
+
+```
+    R53
+    is current destination of, 1c Cabin
+    is going to, 1c Accessible Shaft Level
+    1 Transfer
+    Transfer.Shaft -> Cabin.Shaft
+    Transfer.(Shaft, Destination floor) -> Accessible Shaft Level.(Shaft, Floor)
+```
+
+Notice the line `1 Transfer`. This indicates that the association is formalized by the `Transfer` association
+class which houses the referring attributes. This is represented by the `assoc_class` term in our grammar.
+The `1` indicates that each pairing of a Cabin and Accessible Shaft Level results in a single instance of Transfer.
+This multiplicity is mirrored in the diagram below by the single arrowhead pointing into R53.
+
+[[images/associations_30.png]]
+
+Whenever we have an association class, we'll need two seperate references, one to each side of the association.
+Here, the Transfer association class refers to the Cabin identifier in the first reference and then to the
+Acessible Shaft Level identifier, which happens to have two attributes, in the second reference.
