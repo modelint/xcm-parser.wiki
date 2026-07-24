@@ -10,7 +10,7 @@ class_alias = ',' SP+ acword
 import = SP+ '<import:' icaps_name '>' // Import marker and name of origin subsystem
 class_name = icaps_name
 ```
-The full set of class definitiosn is the `class_set` term with 
+The full set of class definitions is the `class_set` term with 
 each individual class definition as a `class_block` term.
 
 Here is an example class definition:
@@ -25,7 +25,7 @@ attributes
 ```
 
 You can see that it consists of a class name corresponding to the `class_header` term which
-must be followed by exactly one `attribute_block`.  Here we'll focus on the line with the class name.
+must be followed by exactly one `attr_block`.  Here we'll focus on the line with the class name.
 
 There is an unindented `class` keyword followed by the full class name. Each word in the class name should start with
 an uppercase letter with the exception of interstitial minor words which can be all lower case.
@@ -42,7 +42,7 @@ and in keeping the model debugger session logs from getting too verbose.
 #### Imported subsystem
 
 The xcm file defines the content of only one subsystem, but a relationship may span across multiple subsystems within
-a domain.  While the class or classes on the other ond of a spanning relationship may be defined in some other
+a domain.  While the class or classes on the other end of a spanning relationship may be defined in some other
 subsystem, we can import the reference here for the sake of defining the relationship if it is in fact defined
 in the current subsystem.
 

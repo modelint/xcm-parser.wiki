@@ -28,7 +28,7 @@
 
 ---
 
-### Relatonships
+### Relationships
 
 + [Grammar](https://github.com/modelint/xcm-parser/wiki/Relationship-Grammar)
 + [[Associations]]

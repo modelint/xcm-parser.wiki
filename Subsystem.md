@@ -11,8 +11,8 @@ subsystem_alias = ',' SP acword
 num_range = ordinal '-' ordinal
 ```
 
-Here we have the keyword `subsystem` followed by the an `icaps_name` a comma space and then
-the short name (alias). This is works just like it does for the domain name alias so please refer to that
+Here we have the keyword `subsystem` followed by an `icaps_name` a comma space and then
+the short name (alias). This works just like it does for the domain name alias so please refer to that
 explanation.
 
 There is also a number range after a single required space. Each end of the range is an `ordinal` as defined in the

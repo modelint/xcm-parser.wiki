@@ -1,4 +1,4 @@
-This example metadata section is taken from an [older version](https://github.com/modelint/xcm-parser/blob/main/input/elevator.xcm) of the Elevator Management domain's class model.
+This example metadata section is taken from the [Elevator Management domain's class model](https://github.com/modelint/xuml-populate/blob/main/input/elevator/elevator-management/elevator/class-model/elevator.xcm).
 
 ```
 metadata
@@ -41,7 +41,7 @@ The name of an item is followed by a colon and a `text_item` which is any string
 
 Here the name of the item is followed by a `>` symbol and a `resource_item`.  The grammar itself does not resolve the resource to a file name, but the information is passed along to whatever Blueprint module uses it.
 
-For example, the [flatland](https://github.com/modelint/flatland) module passes the name `MIT` to the [tablet-svg](https://github.com/modelint/tablet-svg) module which resolves it to a file name in the users `~/.config/mi-tablet/images` directory using the dictionary defined in the `~/.config/mi-tablet/images.yaml` file.
+For example, the [flatland](https://github.com/modelint/flatland) module passes the name `MIT` to the [tablet-svg](https://github.com/modelint/tablet-svg) module which resolves it to a file name in the user's `~/.config/mi-tablet/images` directory using the dictionary defined in the `~/.config/mi-tablet/images.yaml` file.
 
 Unlike an item, the text describing a `resource_item` is not an arbitrary string. Rather, it is a series of one or more `word` tokens delimited by single spaces. This helps ensure that the item can be mapped to a proper URL. See the `// Words and delimiters` section of the grammar file for more detail.
 

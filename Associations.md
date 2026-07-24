@@ -13,7 +13,7 @@ It might be helpful to see this in diagram form:
 ### Verb phrases
 
 After the `R1` rname we have two lines that each define a phrase and multiplicity on one direction of the
-association. This if followed by one line for each attribute reference, which turns out to be just one in
+association. This is followed by one line for each attribute reference, which turns out to be just one in
 this case.  Here's the grammar:
 
 ```
@@ -30,7 +30,7 @@ phrase = lword (delim lword)*  // Relationship phrase
 lword = r'[a-z][a-z]*' // Lower case only word (used in relationship phrase)
 ```
 
-The two sides of the association are represented by the `t_side` and `p_side` tokens, both of which has the same
+The two sides of the association are represented by the `t_side` and `p_side` tokens, both of which have the same
 structure. This is a verb phrase (any sequence of lower case words), followed by a comma and a single space.
 After that, on the same line, you have the multiplicity.  Here's the grammar for that:
 
@@ -88,7 +88,7 @@ Here is an association formalization (`binref`) that references a multi-attribut
 --
 ```
 Here the identifier of Shaft Level consists of two attributes. The formalization therefore requires two attributes
-on each side to gurantee that a single instance of Shaft Level is referenced.
+on each side to guarantee that a single instance of Shaft Level is referenced.
 
 And here is a generated diagram excerpt:
 
@@ -124,16 +124,16 @@ This multiplicity is mirrored in the diagram below by the single arrowhead point
 
 [[images/associations_30.png]]
 
-Whenever we have an association class, we'll need two seperate references, one to each side of the association.
+Whenever we have an association class, we'll need two separate references, one to each side of the association.
 Here, the Transfer association class refers to the Cabin identifier in the first reference and then to the
-Acessible Shaft Level identifier, which happens to have two attributes, in the second reference.
+Accessible Shaft Level identifier, which happens to have two attributes, in the second reference.
 
-#### Reflexive assocation
+#### Reflexive association
 
 The binary in binary association means that the association has two sides, but not necessarily two
 classes. If both sides of the association land on the same class, you have a reflexive association.
 If this association is NOT formalized with an association class, you need to add 
-a small element to the relationship specification to resolve the referencing and referened side.
+a small element to the relationship specification to resolve the referencing and referenced side.
 Since there is only one class referring to itself, we can specify the verb phrase on the
 referenced (target) side of the association.
 
@@ -153,11 +153,11 @@ adjacent driving lanes for autonomous driving.
 --
 ```
 The terms 'outside' and 'inside' are used in place of 'left' and 'right' so that the same model works in countries
-where people drive on either side of the road, e.g. USA, Europe vs. UK, Australia, Japan.  with 'inside' meaning toward
+where people drive on either side of the road, e.g. USA, Europe vs. UK, Australia, Japan, with 'inside' meaning toward
 the median or opposing traffic.
 
 Note the `reflex` term on the far right of each formalization line. That rightmost `reflex` term establishes
-which side of the assocation is traversed to locate the target identifier. Intuitively, you can work it out
+which side of the association is traversed to locate the target identifier. Intuitively, you can work it out
 by just matching up the phrase and target attribute names. That's fine for the diagram, but not the model itself.
 
 We don't do this with a non-reflexive association since the association side is determined 

@@ -49,7 +49,7 @@ If an attribute has special properties, these are tagged between `{}` braces aft
 space before the opening `{`.
 
 #### Identity tag
-The `I` tag indicates that this attribute is part of an the primary identifier.
+The `I` tag indicates that this attribute is part of the primary identifier.
 
 #### Referential tag
 The `R3` tag indicates that this is a referential attribute (foreign key in relational terminology). It means
@@ -59,8 +59,8 @@ defined on the other side of the `R3` relationship.
 The Shlaer-Mellor methodology defines clear rules regarding how identifier and referential attributes are
 defined and these are appropriated from relational theory.
 
-A `c` might appear after a tagged relationship name. It means that there is a further constraint any value
-that may be assigned to the referential attribute.  That constraint should be defined in the models attribute
+A `c` might appear after a tagged relationship name. It means that there is a further constraint on any value
+that may be assigned to the referential attribute.  That constraint should be defined in the model's attribute
 description which will be outside the xcm file.  For now anyway.
 
     Bank : Bank Name {R3c}
@@ -76,7 +76,7 @@ attributes
     Height : Distance {I2, OR7}
 --
 ```
-Floor's are ordered by height so an [ordinal relationship](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Ordinal-Relationship), `OR7` is defined. As far as the tag is concerned it
+Floors are ordered by height so an [ordinal relationship](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Ordinal-Relationship), `OR7` is defined. As far as the tag is concerned it
 is simply a matter of allowing an `O` character (o, not zero) as part of the relationship name.
 
 
