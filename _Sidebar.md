@@ -23,9 +23,6 @@
 
 ### Classes
 
-+ [[Class grammar]]
-+ [[Domain]]
-+ [[Subsystem]]
 + [[Class name]]
 + [[Attributes]]
 
