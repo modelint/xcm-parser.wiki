@@ -49,8 +49,12 @@ in the current subsystem.
 The general idea, by the way, is that a model component is defined in exactly one subsystem, but may be referenced from
 other subsystems within the same domain.
 
+For an import example we can take an [excerpt from the Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/state-metamodel/state-subsystem/state.xcm)
+itself (the modeling language is itself modeled in multiple subsystems and xcm files).
 
-
-
-
-
+```
+class Effective Event <import:Event>
+```
+Any alias should be omitted, but the source subsystem is named between the angled brackets after the `import`
+keyword and a colon, no spaces. This tells us that the class named `Effective Event` is defined in the `Event`
+subsystem xcm file defined in the same domain.
