@@ -78,3 +78,16 @@ attributes
 ```
 Floor's are ordered by height so an [ordinal relationship](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Ordinal-Relationship), `OR7` is defined. As far as the tag is concerned it
 is simply a matter of allowing an `O` character (o, not zero) as part of the relationship name.
+
+
+#### Derived
+
+A derived attribute is designated using the UML `/` symbol in front of the attribute name with no space
+between the two. It designates an attribute whose value is directly computed from other attributes in the same
+or different classes.
+
+#### Default value
+
+A default value may be specified for an attribute. The single space on either side of the equal sign is required.
+
+    Stop requested : Boolean = false
