@@ -85,6 +85,7 @@ Here is an association formalization (`binref`) that references a multi-attribut
     is location of, 1c Cabin
     is at, 1 Shaft Level
     Cabin.(Shaft, Current floor) -> Shaft Level.(Shaft, Floor)
+--
 ```
 Here the identifier of Shaft Level consists of two attributes. The formalization therefore requires two attributes
 on each side to gurantee that a single instance of Shaft Level is referenced.
@@ -103,7 +104,7 @@ you when it tries to load your model.
 
 #### Associative reference
 
-An associative reference adds a third association class to house the a reference to the class on each side
+An associative reference adds a third association class to house a reference to the class on each side
 of the binary association.  Here's an example:
 
 ```
@@ -113,6 +114,7 @@ of the binary association.  Here's an example:
     1 Transfer
     Transfer.Shaft -> Cabin.Shaft
     Transfer.(Shaft, Destination floor) -> Accessible Shaft Level.(Shaft, Floor)
+--
 ```
 
 Notice the line `1 Transfer`. This indicates that the association is formalized by the `Transfer` association
@@ -125,3 +127,16 @@ This multiplicity is mirrored in the diagram below by the single arrowhead point
 Whenever we have an association class, we'll need two seperate references, one to each side of the association.
 Here, the Transfer association class refers to the Cabin identifier in the first reference and then to the
 Acessible Shaft Level identifier, which happens to have two attributes, in the second reference.
+
+#### Reflexive assocation
+
+The binary in binary association means that the association has two sides, but not necessarily two
+classes. If both sides of the association land on the same class, you have a reflexive association.
+If this association is NOT formalized with an association class, you need to add 
+a small element to the relationship specification to resolve the referencing and referened side.
+Since there is only one class referring to itself, we can specify the verb phrase on the
+referenced (target) side of the association.
+
+Take a look at the `reflex` grammar term inside the `binref` term in our grammar excerpt up above.
+
+Unfortunatley, I don't have an example in the elevator model, but here's one from ...
