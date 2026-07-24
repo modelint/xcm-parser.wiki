@@ -139,8 +139,9 @@ referenced (target) side of the association.
 
 Take a look at the `reflex` grammar term inside the `binref` term in our grammar excerpt up above.
 
-Unfortunatley, I don't have an example in the elevator model, but here's one from one of my
-models defining adjacent driving lanes for autonomous driving.
+Unfortunately, I don't have an example in the elevator model, but here's one from my
+[road model](https://github.com/woven-by-toyota/opensafety-mbse/tree/main/vehicle-guidance-domain) defining 
+adjacent driving lanes for autonomous driving.
 
 ```
     R21
@@ -151,10 +152,17 @@ models defining adjacent driving lanes for autonomous driving.
     Lane.(Outside division, Road Segment) -> Lane Division.(Outside division, Road Segment).is outside adjacent to
 --
 ```
+The terms 'outside' and 'inside' are used in place of 'left' and 'right' so that the same model works in countries
+where people drive on either side of the road, e.g. USA, Europe vs. UK, Australia, Japan.  with 'inside' meaning toward
+the median or opposing traffic.
+
 Note the `reflex` term on the far right of each formalization line. That rightmost `reflex` term establishes
 which side of the assocation is traversed to locate the target identifier. Intuitively, you can work it out
 by just matching up the phrase and target attribute names. That's fine for the diagram, but not the model itself.
 
-Here's the diagram:
+We don't do this with a non-reflexive association since the association side is determined 
+just by looking at the target class.
+
+By the way, here's the diagram:
 
 [[images/associations_40.png]]
