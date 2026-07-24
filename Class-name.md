@@ -17,9 +17,9 @@ Here is an example class definition:
 ```
 class Accessible Shaft Level, ASLEV
 attributes
-    Floor {I, R3}
-    Shaft {I, R3}
-    Bank {R3c}
+    Floor : Level Name {I, R3}
+    Shaft : Shaft ID {I, R3}
+    Bank : Bank Name {R3c}
     Stop requested : Boolean
 --
 ```
