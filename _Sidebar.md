@@ -30,7 +30,7 @@
 
 ### Relatonships
 
-+ [[Relationship grammar]]
++ [Grammar](https://github.com/modelint/xcm-parser/wiki/Relationship-Grammar)
 + [[Associations]]
 + [[Generalizations]]
 + [[Ordinals]]
